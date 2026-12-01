@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="182" viewBox="0 0 418 182" role="img" aria-labelledby="title">
+<title id="title">AI slopper / ompからpiに移行しようと早6ヶ月</title>
+<style>
+text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 14px; fill: #c9d1d9; }
+.dim { fill: #8b949e; }
+.dir { fill: #58a6ff; }
+.sel { fill: #0d1117; font-weight: 600; }
+.bright { fill: #f0f6fc; font-weight: 600; }
+.bold { font-weight: 600; }
+.big { font-size: 17px; }
+.small { font-size: 13px; }
+.tiny { font-size: 12px; }
+.hero { font-size: 28px; font-weight: 700; fill: url(#hero); }
+.body { font-size: 16px; }
+.type { opacity: 0; }
+@keyframes type {
+  0%, 10.87% { transform: translateX(0); opacity: 1; animation-timing-function: steps(6, end); }
+  22.61%, 29.13% { transform: translateX(50.4px); opacity: 1; }
+  29.14%, 100% { transform: translateX(50.4px); opacity: 0; }
+}
+@keyframes printed { 0%, 29.13% { opacity: 0; } 29.14%, 100% { opacity: 1; } }
+@keyframes ready { 0%, 36.96% { opacity: 0; } 36.97%, 100% { opacity: 1; } }
+@keyframes blink { 0%, 50% { opacity: 1; } 50.01%, 60.87% { opacity: 0; } 60.88%, 73.91% { opacity: 1; } 73.92%, 84.78% { opacity: 0; } 84.79%, 100% { opacity: 1; } }
+@media (prefers-reduced-motion: no-preference) {
+  .type { animation: type 4.6s; }
+  .printed { animation: printed 4.6s; }
+  .ready { animation: ready 4.6s; }
+  .blink { animation: blink 4.6s; }
+}
+</style>
+<defs>
+<linearGradient id="hero"><stop offset="0" stop-color="#79c0ff"/><stop offset="1" stop-color="#d2a8ff"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="417" height="181" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 36V10.5A9.5 9.5 0 0 1 10.5 1h397a9.5 9.5 0 0 1 9.5 9.5V36z" fill="#161b22"/>
+<path d="M1 36.5h416" stroke="#30363d"/>
+<circle cx="22" cy="18.5" r="6" fill="#ff5f57"/><circle cx="42" cy="18.5" r="6" fill="#febc2e"/><circle cx="62" cy="18.5" r="6" fill="#28c840"/>
+<text x="209" y="23" text-anchor="middle" class="dim small">zsh</text>
+<text x="20" y="62" class="dir bold">~</text><path d="M37 52.5l4.5 4.5-4.5 4.5" fill="none" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="398" y="62" text-anchor="end" class="dim small">WANAB3@github</text>
+<text x="54" y="62" textLength="50.4" class="bright">whoami</text>
+<g class="type"><rect x="54" y="46" width="62.4" height="22" fill="#0d1117"/><rect x="54" y="48.5" width="8.4" height="17" rx="1" fill="#58a6ff"/></g>
+<g class="printed">
+<text x="20" y="100" class="hero">AI slopper</text>
+<text x="20" y="130" class="body" xml:lang="ja">ompからpiに移行しようと早6ヶ月</text>
+</g>
+<g class="ready"><text x="20" y="162" class="dir bold">~</text><path d="M37 152.5l4.5 4.5-4.5 4.5" fill="none" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><g class="blink"><rect x="54" y="148.5" width="8.4" height="17" rx="1" fill="#58a6ff"/></g></g>
+</svg>
